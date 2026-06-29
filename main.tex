@@ -1,0 +1,120 @@
+\documentclass[
+  reprint,
+  amsmath,
+  amssymb,
+  aps
+]{revtex4-1}
+
+\usepackage{graphicx}
+\usepackage{dcolumn}
+\usepackage{bm}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\projectname}{Project Name}
+
+\begin{document}
+
+\preprint{GAP Note}
+
+\title{Short Descriptive Title for the GAP Note}
+
+\author{First Author}
+\email{first.author@example.edu}
+\author{Second Author}
+\affiliation{Department or Collaboration, Institution, City, State/Province, Country}
+
+\date{\today}
+
+\begin{abstract}
+Write a concise summary of the purpose, method, main result, and intended use of this note.
+Keep this paragraph self-contained and avoid citations unless they are essential.
+\end{abstract}
+
+\maketitle
+
+\section{\label{sec:introduction}Introduction and Motivation}
+
+State the scientific or technical problem, why the work matters, and what this note contributes.
+Define \projectname{} or any recurring shorthand before using it throughout the manuscript.
+
+\section{\label{sec:background}Background}
+
+Summarize the minimum context needed for a reader to understand the note.
+Use citations like Ref.~\cite{example-reference} for prior work, instrument papers, software, or datasets.
+
+\section{\label{sec:requirements}Requirements or Inputs}
+
+List the hardware, software, data products, assumptions, or analysis prerequisites.
+Table~\ref{tab:requirements} shows a compact example format.
+
+\begin{table}[b]
+  \caption{\label{tab:requirements}Example requirements table. Replace entries with project-specific items.}
+  \begin{ruledtabular}
+    \begin{tabular}{lll}
+      Item & Purpose & Notes \\
+      \hline
+      Dataset or device & Primary input & Version/date \\
+      Software package & Analysis or control & Version \\
+      Calibration file & Configuration & Location \\
+    \end{tabular}
+  \end{ruledtabular}
+\end{table}
+
+\section{\label{sec:method}Method or Procedure}
+
+Describe the workflow in reproducible steps.
+Include configuration details, command examples, equations, or operational constraints when they are needed.
+
+\begin{equation}
+  y = mx + b ,
+  \label{eq:example}
+\end{equation}
+
+Equation~\ref{eq:example} is a placeholder for a model, calibration relation, or analysis definition.
+
+\section{\label{sec:results}Results or Validation}
+
+Report the main output, performance checks, validation plots, or comparison against expectations.
+Figure~\ref{fig:placeholder} shows a figure placeholder that compiles without an external image file.
+
+\begin{figure}[t]
+  \centering
+  \fbox{\begin{minipage}[c][1.6in][c]{0.86\linewidth}
+    \centering
+    Replace this box with a figure using \texttt{\textbackslash includegraphics}.
+  \end{minipage}}
+  \caption{\label{fig:placeholder}Short caption explaining the figure, what is plotted, and the key takeaway.}
+\end{figure}
+
+\section{\label{sec:discussion}Discussion}
+
+Explain limitations, systematic uncertainties, operational caveats, or design tradeoffs.
+This section is also a useful place to compare alternatives and justify choices.
+
+\section{\label{sec:conclusion}Conclusion}
+
+Summarize what was built or measured, what the reader can reuse, and what remains to be done.
+
+\begin{acknowledgments}
+Add funding, collaboration, facility, and individual acknowledgments here.
+\end{acknowledgments}
+
+\appendix
+
+\section{\label{app:details}Additional Details}
+
+Use appendices for long command listings, configuration files, derivations, or supporting checks that would interrupt the main flow.
+
+\bibliography{references}
+
+\end{document}
